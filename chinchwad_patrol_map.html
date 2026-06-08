@@ -1,0 +1,1813 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_85da0f29b5382eafbb8842aa44d54a1d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_85da0f29b5382eafbb8842aa44d54a1d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_85da0f29b5382eafbb8842aa44d54a1d = L.map(
+                "map_85da0f29b5382eafbb8842aa44d54a1d",
+                {
+                    center: [18.62640696252228, 73.79583511225489],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+
+            
+
+        
+    
+            var tile_layer_c7c2ac55fe8562b227f0de56298f2f22 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c7c2ac55fe8562b227f0de56298f2f22.addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var marker_0c2d2e85a715fa19f7f984f20774de7c = L.marker(
+                [18.6194568, 73.7826667],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_8afec323e5d7ef8e2ff632cdac4c7da3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_0c2d2e85a715fa19f7f984f20774de7c.bindTooltip(
+                `<div>
+                     PRIORITY: Oam Ganesh Temple (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0c2d2e85a715fa19f7f984f20774de7c.setIcon(icon_8afec323e5d7ef8e2ff632cdac4c7da3);
+            
+    
+            var marker_1139a3eaf626cd5cafd765277d11769a = L.marker(
+                [18.6130233, 73.7828722],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_e93c678c70d07746c0662e8bd937b24b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_1139a3eaf626cd5cafd765277d11769a.bindTooltip(
+                `<div>
+                     PRIORITY: Hanuman & Shani Mandir (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1139a3eaf626cd5cafd765277d11769a.setIcon(icon_e93c678c70d07746c0662e8bd937b24b);
+            
+    
+            var marker_9861024308e1f08366eb693cc7c12609 = L.marker(
+                [18.6357229, 73.7961224],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_f5c0ce5da5a7a7c53924606247576f38 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9861024308e1f08366eb693cc7c12609.bindTooltip(
+                `<div>
+                     PRIORITY: Big Bazaar (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9861024308e1f08366eb693cc7c12609.setIcon(icon_f5c0ce5da5a7a7c53924606247576f38);
+            
+    
+            var marker_0359e69e4cecf8cdeac2043ea61eda93 = L.marker(
+                [18.6192545, 73.7824318],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_a184cdaab0f23fe8f72703284134e38c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_0359e69e4cecf8cdeac2043ea61eda93.bindTooltip(
+                `<div>
+                     PRIORITY: Chittarao Ganesh Temple (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0359e69e4cecf8cdeac2043ea61eda93.setIcon(icon_a184cdaab0f23fe8f72703284134e38c);
+            
+    
+            var marker_ce7b6483543a906a2fdfe624fcf4f5d3 = L.marker(
+                [18.6340684, 73.8128775],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_3de4d5331710fe6ddbbdb6282f5ed8e7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_ce7b6483543a906a2fdfe624fcf4f5d3.bindTooltip(
+                `<div>
+                     PRIORITY: Pro Natural (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ce7b6483543a906a2fdfe624fcf4f5d3.setIcon(icon_3de4d5331710fe6ddbbdb6282f5ed8e7);
+            
+    
+            var marker_4f416dfdfe4bee2bdc86c46856ea3d01 = L.marker(
+                [18.6099701, 73.7822441],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_d856f09c089c0e73fc82877741652a70 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_4f416dfdfe4bee2bdc86c46856ea3d01.bindTooltip(
+                `<div>
+                     PRIORITY: धंगरबाबा देऊळ (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4f416dfdfe4bee2bdc86c46856ea3d01.setIcon(icon_d856f09c089c0e73fc82877741652a70);
+            
+    
+            var marker_9dad8bca309ba8a2e753967674d40382 = L.marker(
+                [18.6118916, 73.7837618],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_9bbb4879a0e52d56c51beb25643c0fdf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9dad8bca309ba8a2e753967674d40382.bindTooltip(
+                `<div>
+                     PRIORITY: nan (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9dad8bca309ba8a2e753967674d40382.setIcon(icon_9bbb4879a0e52d56c51beb25643c0fdf);
+            
+    
+            var marker_37afeb89b9b5b727088e90c06d6062e7 = L.marker(
+                [18.6293693, 73.7803673],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_b8c0d60a2a9760f55858d2bba691aaa7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_37afeb89b9b5b727088e90c06d6062e7.bindTooltip(
+                `<div>
+                     PRIORITY: Chinchwad Gaon Bhaji Mandai (marketplace)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_37afeb89b9b5b727088e90c06d6062e7.setIcon(icon_b8c0d60a2a9760f55858d2bba691aaa7);
+            
+    
+            var marker_8e1d9f190e9e5c5bb7ea487a0b66e5f5 = L.marker(
+                [18.6241778, 73.7786542],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_0cca557197c4c85a4f64713a9335391a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_8e1d9f190e9e5c5bb7ea487a0b66e5f5.bindTooltip(
+                `<div>
+                     PRIORITY: Shree Dhaneshwar Mahadev Mandir (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8e1d9f190e9e5c5bb7ea487a0b66e5f5.setIcon(icon_0cca557197c4c85a4f64713a9335391a);
+            
+    
+            var marker_7f40f966765779074685acf329e6e397 = L.marker(
+                [18.6423197, 73.7755034],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_238b20ff8e21d67ae01204c8f0212d14 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_7f40f966765779074685acf329e6e397.bindTooltip(
+                `<div>
+                     PRIORITY: nan (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7f40f966765779074685acf329e6e397.setIcon(icon_238b20ff8e21d67ae01204c8f0212d14);
+            
+    
+            var marker_573f338466c1ee2f8d78c6f194c27689 = L.marker(
+                [18.6122573, 73.7845704],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_816f2f88b0c8999ac80cce3897aa7a4c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_573f338466c1ee2f8d78c6f194c27689.bindTooltip(
+                `<div>
+                     PRIORITY: Malhar Pan Shop (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_573f338466c1ee2f8d78c6f194c27689.setIcon(icon_816f2f88b0c8999ac80cce3897aa7a4c);
+            
+    
+            var marker_d7db1f46ab241a977d81b441c7a5af4c = L.marker(
+                [18.611501, 73.7941299],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_6fd1438b7f96b963365a9b451c8878fa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_d7db1f46ab241a977d81b441c7a5af4c.bindTooltip(
+                `<div>
+                     PRIORITY: nan (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d7db1f46ab241a977d81b441c7a5af4c.setIcon(icon_6fd1438b7f96b963365a9b451c8878fa);
+            
+    
+            var marker_533e5b832f30ba0c4353b50e24e80eac = L.marker(
+                [18.6094864, 73.7947047],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_969fc156c37d05f307db11e0a5034c8a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_533e5b832f30ba0c4353b50e24e80eac.bindTooltip(
+                `<div>
+                     PRIORITY: nan (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_533e5b832f30ba0c4353b50e24e80eac.setIcon(icon_969fc156c37d05f307db11e0a5034c8a);
+            
+    
+            var marker_9aca0849f2494663aae49498041d4981 = L.marker(
+                [18.6093837, 73.775097],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_ca67ceb7be0839419d3a777bca258a8c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9aca0849f2494663aae49498041d4981.bindTooltip(
+                `<div>
+                     PRIORITY: nan (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9aca0849f2494663aae49498041d4981.setIcon(icon_ca67ceb7be0839419d3a777bca258a8c);
+            
+    
+            var marker_c0a4da43534d3ef7b98f32395b5acd86 = L.marker(
+                [18.6108719, 73.7772044],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_843f5778a50d3985d96bdd4d44881b31 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_c0a4da43534d3ef7b98f32395b5acd86.bindTooltip(
+                `<div>
+                     PRIORITY: बालाजी वरायटीज (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c0a4da43534d3ef7b98f32395b5acd86.setIcon(icon_843f5778a50d3985d96bdd4d44881b31);
+            
+    
+            var marker_12b7a11425a5b441b6afeae03966300b = L.marker(
+                [18.6142545, 73.7882956],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_98786aea088664e6a811d22d8074421c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_12b7a11425a5b441b6afeae03966300b.bindTooltip(
+                `<div>
+                     PRIORITY: nan (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_12b7a11425a5b441b6afeae03966300b.setIcon(icon_98786aea088664e6a811d22d8074421c);
+            
+    
+            var marker_6308677b9b7e4227f4a9106534027732 = L.marker(
+                [18.6279885, 73.7806455],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_4362845c369891ae80174d7c5e33d18f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_6308677b9b7e4227f4a9106534027732.bindTooltip(
+                `<div>
+                     PRIORITY: nan (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6308677b9b7e4227f4a9106534027732.setIcon(icon_4362845c369891ae80174d7c5e33d18f);
+            
+    
+            var marker_55bc73ccbb473f16e74308f016a4ef0c = L.marker(
+                [18.6263157, 73.7784417],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_5b773774352bbf6fcf5ce2dcdc2d39a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_55bc73ccbb473f16e74308f016a4ef0c.bindTooltip(
+                `<div>
+                     PRIORITY: Morya Gosavi Temple (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_55bc73ccbb473f16e74308f016a4ef0c.setIcon(icon_5b773774352bbf6fcf5ce2dcdc2d39a7);
+            
+    
+            var marker_abf5ae6c5144b412e95a934a21283ebe = L.marker(
+                [18.6133637, 73.7754136],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_32c3dd85563859c74dc197c6f15efaa8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_abf5ae6c5144b412e95a934a21283ebe.bindTooltip(
+                `<div>
+                     PRIORITY: nan (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_abf5ae6c5144b412e95a934a21283ebe.setIcon(icon_32c3dd85563859c74dc197c6f15efaa8);
+            
+    
+            var marker_50c64bb914711659934f80a8b6a74ed2 = L.marker(
+                [18.6128815, 73.8055042],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_e4231fef79fc1903027cd308482cae0a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_50c64bb914711659934f80a8b6a74ed2.bindTooltip(
+                `<div>
+                     PRIORITY: kalimata mandir (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_50c64bb914711659934f80a8b6a74ed2.setIcon(icon_e4231fef79fc1903027cd308482cae0a);
+            
+    
+            var marker_f97104b4e180d7ed986985f6c0da343e = L.marker(
+                [18.6286186, 73.7861978],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_286a852469a387eb5dbd50bba7b472af = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_f97104b4e180d7ed986985f6c0da343e.bindTooltip(
+                `<div>
+                     PRIORITY: nan (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f97104b4e180d7ed986985f6c0da343e.setIcon(icon_286a852469a387eb5dbd50bba7b472af);
+            
+    
+            var marker_37dc7f1fb2cb7482a2bcbca031e16437 = L.marker(
+                [18.6232362, 73.8087409],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_5ca21dba727a7e92331e36bc09167d37 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_37dc7f1fb2cb7482a2bcbca031e16437.bindTooltip(
+                `<div>
+                     PRIORITY: nan (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_37dc7f1fb2cb7482a2bcbca031e16437.setIcon(icon_5ca21dba727a7e92331e36bc09167d37);
+            
+    
+            var marker_79c4bcec8e2be3c1011c95a7e3167d6e = L.marker(
+                [18.626425526776046, 73.7783983865232],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_499a31f0db9b281642c8f924b473fd84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_79c4bcec8e2be3c1011c95a7e3167d6e.bindTooltip(
+                `<div>
+                     PRIORITY: मोरया गोसावी मंदीर (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_79c4bcec8e2be3c1011c95a7e3167d6e.setIcon(icon_499a31f0db9b281642c8f924b473fd84);
+            
+    
+            var marker_f7a40c3cfc0ca89d875a7a157a1f96e9 = L.marker(
+                [18.62199717906378, 73.77573902404083],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_17606b9bdfaefe93e3e417da3e5fda86 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_f7a40c3cfc0ca89d875a7a157a1f96e9.bindTooltip(
+                `<div>
+                     PRIORITY: Small Commercial Zone (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f7a40c3cfc0ca89d875a7a157a1f96e9.setIcon(icon_17606b9bdfaefe93e3e417da3e5fda86);
+            
+    
+            var marker_0c45ac1117056c9eab90661b51fbe9da = L.marker(
+                [18.638754669593634, 73.80167501048774],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_274f3a8e75da08e595f66a6fcc905126 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_0c45ac1117056c9eab90661b51fbe9da.bindTooltip(
+                `<div>
+                     PRIORITY: Auto Cluster Exhibition Centre (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0c45ac1117056c9eab90661b51fbe9da.setIcon(icon_274f3a8e75da08e595f66a6fcc905126);
+            
+    
+            var marker_7dc8c0a59b5276f8d136ac5c1c46aec1 = L.marker(
+                [18.61486475616773, 73.81401909893245],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_4bb00a641b06b034347982e26304d881 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_7dc8c0a59b5276f8d136ac5c1c46aec1.bindTooltip(
+                `<div>
+                     PRIORITY: ICC Devi Gurav Tech Park (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7dc8c0a59b5276f8d136ac5c1c46aec1.setIcon(icon_4bb00a641b06b034347982e26304d881);
+            
+    
+            var marker_09774d6a9bb0a0f94cdb71768010f9fc = L.marker(
+                [18.627706996349858, 73.80339704860515],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_e8c2460285cac0e1af6e5e668645084b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_09774d6a9bb0a0f94cdb71768010f9fc.bindTooltip(
+                `<div>
+                     PRIORITY: nan (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_09774d6a9bb0a0f94cdb71768010f9fc.setIcon(icon_e8c2460285cac0e1af6e5e668645084b);
+            
+    
+            var marker_e9822acda2e458164c80cbf5924c4610 = L.marker(
+                [18.623914175270194, 73.80312077213988],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_659f729c3b9d3bbd6bbc54b91cf53344 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_e9822acda2e458164c80cbf5924c4610.bindTooltip(
+                `<div>
+                     PRIORITY: Our Lady Consoler of the Afflicted Church (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e9822acda2e458164c80cbf5924c4610.setIcon(icon_659f729c3b9d3bbd6bbc54b91cf53344);
+            
+    
+            var marker_46135513e4f422a4f43c7d09cd71f5dc = L.marker(
+                [18.63229657769336, 73.78624979755307],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_ecd69e260ff04ce981890c5c2428754f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_46135513e4f422a4f43c7d09cd71f5dc.bindTooltip(
+                `<div>
+                     PRIORITY: MAHLE (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_46135513e4f422a4f43c7d09cd71f5dc.setIcon(icon_ecd69e260ff04ce981890c5c2428754f);
+            
+    
+            var marker_10cb0186852281fdc5dd24058a9af215 = L.marker(
+                [18.63719749821691, 73.79723588814355],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_b2703377a69991b07b8c0bf8980864ad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_10cb0186852281fdc5dd24058a9af215.bindTooltip(
+                `<div>
+                     PRIORITY: DMart (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_10cb0186852281fdc5dd24058a9af215.setIcon(icon_b2703377a69991b07b8c0bf8980864ad);
+            
+    
+            var marker_b48acb6e58f16cf54af4c94ffa9335df = L.marker(
+                [18.61411642099574, 73.77781925882566],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_d67fa50cac0a19c8b8347619e57b7cef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_b48acb6e58f16cf54af4c94ffa9335df.bindTooltip(
+                `<div>
+                     PRIORITY: गणपती मंदिर (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b48acb6e58f16cf54af4c94ffa9335df.setIcon(icon_d67fa50cac0a19c8b8347619e57b7cef);
+            
+    
+            var marker_aedc0824abacd025147bd1e1b2e45cd8 = L.marker(
+                [18.61467989947327, 73.77999384075319],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_38d7be8fbc04eff3f0be19850d2faa46 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_aedc0824abacd025147bd1e1b2e45cd8.bindTooltip(
+                `<div>
+                     PRIORITY: श्री विठ्ठल रुखमिणी देऊळ (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_aedc0824abacd025147bd1e1b2e45cd8.setIcon(icon_38d7be8fbc04eff3f0be19850d2faa46);
+            
+    
+            var marker_2d356c62d9be41e5121102c0f73b1668 = L.marker(
+                [18.614367554740607, 73.7781094845212],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_df55124273225f6d53c7ada160430cd5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_2d356c62d9be41e5121102c0f73b1668.bindTooltip(
+                `<div>
+                     PRIORITY: दत्त देऊळ (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2d356c62d9be41e5121102c0f73b1668.setIcon(icon_df55124273225f6d53c7ada160430cd5);
+            
+    
+            var marker_87f6a1e3512890650948b8cc392f4028 = L.marker(
+                [18.614370550114916, 73.7801894566512],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_55454f9505a485c48696e1b8fd34ee84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_87f6a1e3512890650948b8cc392f4028.bindTooltip(
+                `<div>
+                     PRIORITY: श्री बापुजीबुवा देऊळ (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_87f6a1e3512890650948b8cc392f4028.setIcon(icon_55454f9505a485c48696e1b8fd34ee84);
+            
+    
+            var marker_df45f7a11defc553f9366c481d7d02b8 = L.marker(
+                [18.6098215, 73.8007992],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_d277eaedb997fdcee8687b057ae27dcb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_df45f7a11defc553f9366c481d7d02b8.bindTooltip(
+                `<div>
+                     PRIORITY: MAHALAXMI MANDIR (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_df45f7a11defc553f9366c481d7d02b8.setIcon(icon_d277eaedb997fdcee8687b057ae27dcb);
+            
+    
+            var marker_fb3d91f1c111a08ee804478b7d559a2d = L.marker(
+                [18.628712233398783, 73.78360842562708],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_8eb07095d8222fd308a4bd3938904089 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_fb3d91f1c111a08ee804478b7d559a2d.bindTooltip(
+                `<div>
+                     PRIORITY: nan (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fb3d91f1c111a08ee804478b7d559a2d.setIcon(icon_8eb07095d8222fd308a4bd3938904089);
+            
+    
+            var marker_77b5f41f92d593fbaaf126e271346b9a = L.marker(
+                [18.62640162698004, 73.77889886199056],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_adcfe878735734b579363b6095eb1df6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_77b5f41f92d593fbaaf126e271346b9a.bindTooltip(
+                `<div>
+                     PRIORITY: nan (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_77b5f41f92d593fbaaf126e271346b9a.setIcon(icon_adcfe878735734b579363b6095eb1df6);
+            
+    
+            var marker_baee2b3035877f77cba0c74b6cbd52bc = L.marker(
+                [18.6244109962572, 73.77913581319473],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_c3966281cc6ad32d884219e8e8fe291a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_baee2b3035877f77cba0c74b6cbd52bc.bindTooltip(
+                `<div>
+                     PRIORITY: मंगलमूर्ती वाडा (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_baee2b3035877f77cba0c74b6cbd52bc.setIcon(icon_c3966281cc6ad32d884219e8e8fe291a);
+            
+    
+            var marker_f95493affa72546966655a14402ca212 = L.marker(
+                [18.62685885486703, 73.77911762791953],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_86eda39001e7475015743ff6e8979e75 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_f95493affa72546966655a14402ca212.bindTooltip(
+                `<div>
+                     PRIORITY: nan (marketplace)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f95493affa72546966655a14402ca212.setIcon(icon_86eda39001e7475015743ff6e8979e75);
+            
+    
+            var marker_56f1675467263f961eb5a6ee78dd194b = L.marker(
+                [18.622649317944315, 73.79072338283537],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_30fab72e190b24f39e6b53c6b8381700 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_56f1675467263f961eb5a6ee78dd194b.bindTooltip(
+                `<div>
+                     PRIORITY: Aarambh Banquet (events_venue)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_56f1675467263f961eb5a6ee78dd194b.setIcon(icon_30fab72e190b24f39e6b53c6b8381700);
+            
+    
+            var marker_5c14f12a8206810b027bab62eb996fc5 = L.marker(
+                [18.611229929971124, 73.78279922976304],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_b9b3d1d0515497772e54fe8481338b9d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_5c14f12a8206810b027bab62eb996fc5.bindTooltip(
+                `<div>
+                     PRIORITY: साई बाबा ऑटोव्हिल्स (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5c14f12a8206810b027bab62eb996fc5.setIcon(icon_b9b3d1d0515497772e54fe8481338b9d);
+            
+    
+            var marker_4792220b8f14c51726e558cf90019cc0 = L.marker(
+                [18.61154775, 73.7826134],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_3789ce8dc814c68858ebd582f1f59868 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_4792220b8f14c51726e558cf90019cc0.bindTooltip(
+                `<div>
+                     PRIORITY: nan (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4792220b8f14c51726e558cf90019cc0.setIcon(icon_3789ce8dc814c68858ebd582f1f59868);
+            
+    
+            var marker_4714fa6950303006e8370c62db903d73 = L.marker(
+                [18.60976039938982, 73.77581058195997],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_88e5e140cca122b3f2f8f25c9ecbc300 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_4714fa6950303006e8370c62db903d73.bindTooltip(
+                `<div>
+                     PRIORITY: श्रीशक्ती गणपती मंदिर (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4714fa6950303006e8370c62db903d73.setIcon(icon_88e5e140cca122b3f2f8f25c9ecbc300);
+            
+    
+            var marker_43f5542ded8db5e3842cc3e079b5b0b7 = L.marker(
+                [18.61493225, 73.78071609999999],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_f96ed77839345d39c4aab4e6583902ea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_43f5542ded8db5e3842cc3e079b5b0b7.bindTooltip(
+                `<div>
+                     PRIORITY: विर देवस्थान (place_of_worship)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_43f5542ded8db5e3842cc3e079b5b0b7.setIcon(icon_f96ed77839345d39c4aab4e6583902ea);
+            
+    
+            var marker_8d91d6760c2992bffb56587414e38ea1 = L.marker(
+                [18.628419107411652, 73.80681027018285],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_a5db7d1833563e362be27ff7e12deca0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_8d91d6760c2992bffb56587414e38ea1.bindTooltip(
+                `<div>
+                     PRIORITY: HOLIDAY INN EXPRESS (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8d91d6760c2992bffb56587414e38ea1.setIcon(icon_a5db7d1833563e362be27ff7e12deca0);
+            
+    
+            var marker_c37bffb3b16280943654a306207990e7 = L.marker(
+                [18.63307904556475, 73.79903259611612],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_50ddf71cec85044622d3f9d2ee5ce60c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_c37bffb3b16280943654a306207990e7.bindTooltip(
+                `<div>
+                     PRIORITY: Kohinoor B-Zone (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c37bffb3b16280943654a306207990e7.setIcon(icon_50ddf71cec85044622d3f9d2ee5ce60c);
+            
+    
+            var marker_8171ab0784d533945aad61082abe1eaa = L.marker(
+                [18.626846871908963, 73.80123726606355],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_240b70f69808fd13df9454ccfc4c5d1e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_8171ab0784d533945aad61082abe1eaa.bindTooltip(
+                `<div>
+                     PRIORITY: Shewale Centre (nan)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8171ab0784d533945aad61082abe1eaa.setIcon(icon_240b70f69808fd13df9454ccfc4c5d1e);
+            
+    
+            var poly_line_d17466eb8d834114f297f635e05dd174 = L.polyline(
+                [[18.6341185, 73.8129897], [18.6337287, 73.812956], [18.6334584, 73.8129326], [18.6337287, 73.812956], [18.6337948, 73.8125571], [18.6337287, 73.812956], [18.6334584, 73.8129326], [18.6331873, 73.8129091], [18.6332695, 73.8116096], [18.6339861, 73.8116249], [18.6339713, 73.8119461], [18.6339791, 73.8121568], [18.6338704, 73.8124483], [18.6339791, 73.8121568], [18.6340735, 73.8124652], [18.6339791, 73.8121568], [18.6339713, 73.8119461], [18.6339861, 73.8116249], [18.6332695, 73.8116096], [18.6331873, 73.8129091], [18.6334584, 73.8129326], [18.6337287, 73.812956], [18.6341185, 73.8129897], [18.6345295, 73.8123306], [18.6341185, 73.8129897], [18.6336534, 73.8134715], [18.6334335, 73.8134654], [18.6331605, 73.8134341], [18.6330839, 73.8148844], [18.6330535, 73.8153177], [18.6330326, 73.8158339], [18.6337493, 73.8160372], [18.6336985, 73.8166231], [18.63366, 73.8172432], [18.6329983, 73.8172126], [18.6329941, 73.8172628], [18.6328013, 73.8198664], [18.6327962, 73.8199421], [18.6327247, 73.8199344], [18.632054, 73.819862], [18.6296849, 73.8195933], [18.6296066, 73.8195759], [18.6283486, 73.8194481], [18.6275953, 73.8193968], [18.6272371, 73.8193725], [18.6262897, 73.8192943], [18.6262908, 73.8191999], [18.625209, 73.8178418], [18.6242242, 73.8167166], [18.6241294, 73.8165795], [18.6198894, 73.8113892], [18.6241294, 73.8165795], [18.6242242, 73.8167166], [18.625209, 73.8178418], [18.6262908, 73.8191999], [18.6276042, 73.8193025], [18.628352, 73.8193534], [18.6295823, 73.8194734], [18.629672, 73.8195068], [18.6320539, 73.8197858], [18.6327297, 73.8198587], [18.6329247, 73.8172569], [18.6330302, 73.8158923], [18.6330326, 73.8158339], [18.6330535, 73.8153177], [18.6330839, 73.8148844], [18.6335797, 73.8148935], [18.6336534, 73.8134715], [18.6341185, 73.8129897]],
+                {"bubblingMouseEvents": true, "color": "#e6194B", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e6194B", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            poly_line_d17466eb8d834114f297f635e05dd174.bindTooltip(
+                `<div>
+                     Drone D1 patrol loop — 6.59 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_270cdd6d133b455d88c447d71ad0bcc4 = L.circleMarker(
+                [18.6341185, 73.8129897],
+                {"bubblingMouseEvents": true, "color": "#e6194B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e6194B", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            circle_marker_270cdd6d133b455d88c447d71ad0bcc4.bindTooltip(
+                `<div>
+                     D1 home/hover
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_9b2732c8e9b2466a2e260f8083360457 = L.polyline(
+                [[18.6129443, 73.8056867], [18.6128521, 73.805798], [18.612624, 73.8054985], [18.6130579, 73.8051352], [18.6132696, 73.8052937], [18.6130579, 73.8051352], [18.6123512, 73.8038429], [18.6118493, 73.8038376], [18.6117867, 73.8039448], [18.6117251, 73.8038031], [18.6115954, 73.8031047], [18.611568, 73.8028449], [18.6114881, 73.8025719], [18.611357, 73.802323], [18.6111857, 73.8020286], [18.6111027, 73.8019205], [18.6110182, 73.8016171], [18.6108903, 73.8014963], [18.6107831, 73.8012808], [18.6102554, 73.8012769], [18.6107831, 73.8012808], [18.6106471, 73.8010001], [18.6105979, 73.8005019], [18.6102279, 73.8004594], [18.6105979, 73.8005019], [18.6108467, 73.8005004], [18.6110505, 73.8005364], [18.6118342, 73.800709], [18.6118967, 73.8007105], [18.6124394, 73.8006711], [18.6127167, 73.800651], [18.6133579, 73.8006044], [18.6134276, 73.8005992], [18.6148767, 73.8006012], [18.6157639, 73.8007406], [18.6164585, 73.8007979], [18.6167037, 73.8008041], [18.6170541, 73.800813], [18.6176638, 73.8008047], [18.6181956, 73.8008265], [18.6194621, 73.800931], [18.6195528, 73.800917], [18.6197843, 73.8012528], [18.619721, 73.8013085], [18.6190974, 73.8017091], [18.619502, 73.8021484], [18.6192955, 73.8023709], [18.6194039, 73.8025311], [18.6194684, 73.8024366], [18.6194039, 73.8025311], [18.6192853, 73.8027908], [18.6190333, 73.8034227], [18.6193046, 73.803517], [18.6202205, 73.8038197], [18.6205181, 73.8039359], [18.6207696, 73.8040825], [18.6230162, 73.8082446], [18.6279523, 73.8068756], [18.6280445, 73.8071135], [18.6275876, 73.806748], [18.6274967, 73.8066753], [18.6268688, 73.8061876], [18.6267082, 73.8060446], [18.6263943, 73.805773], [18.6263765, 73.8057801], [18.6261935, 73.8055485], [18.6262101, 73.8055218], [18.6258963, 73.8053972], [18.6246913, 73.8041263], [18.6246493, 73.8031202], [18.6246485, 73.8027955], [18.6239948, 73.8002681], [18.6225356, 73.8014888], [18.622175, 73.8019368], [18.621469, 73.8027094], [18.6213639, 73.8028151], [18.6211622, 73.8030182], [18.6208193, 73.803335], [18.6202205, 73.8038197], [18.6198829, 73.8040823], [18.6197633, 73.8042122], [18.6196486, 73.8043368], [18.6195314, 73.8044641], [18.6194716, 73.804529], [18.6193166, 73.804744], [18.619274, 73.8048031], [18.6191123, 73.8050385], [18.6189982, 73.805213], [18.6189074, 73.8052616], [18.6178737, 73.8053234], [18.6177022, 73.8052916], [18.6174859, 73.8052515], [18.6172672, 73.8052071], [18.6166794, 73.8050878], [18.6162659, 73.8050068], [18.6159448, 73.804923], [18.6158936, 73.8049096], [18.6152989, 73.8047364], [18.6150731, 73.8046858], [18.6143013, 73.8046268], [18.6135975, 73.8048246], [18.6130579, 73.8051352], [18.6132696, 73.8052937], [18.6129443, 73.8056867]],
+                {"bubblingMouseEvents": true, "color": "#3cb44b", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3cb44b", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            poly_line_9b2732c8e9b2466a2e260f8083360457.bindTooltip(
+                `<div>
+                     Drone D2 patrol loop — 6.12 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8a1d909164e1eecdbb019f37870c5b62 = L.circleMarker(
+                [18.6129443, 73.8056867],
+                {"bubblingMouseEvents": true, "color": "#3cb44b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3cb44b", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            circle_marker_8a1d909164e1eecdbb019f37870c5b62.bindTooltip(
+                `<div>
+                     D2 home/hover
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_79443ff345d1dfac3e9101c864b95a0d = L.polyline(
+                [[18.6149716, 73.7807789], [18.6150991, 73.7808159], [18.6150605, 73.7809667], [18.611773, 73.7824061], [18.6115915, 73.7831604], [18.6114264, 73.7835067], [18.6116336, 73.7836874], [18.6122535, 73.7841906], [18.6123166, 73.7842444], [18.6122743, 73.7843162], [18.6122244, 73.7843833], [18.6121812, 73.7843476], [18.6121537, 73.7843249], [18.6119658, 73.7841715], [18.6116713, 73.7839325], [18.6114221, 73.7837526], [18.6115372, 73.783717], [18.6122036, 73.7842577], [18.6122743, 73.7843162], [18.6122244, 73.7843833], [18.6121812, 73.7843476], [18.6121537, 73.7843249], [18.6122036, 73.7842577], [18.6122743, 73.7843162], [18.6122244, 73.7843833], [18.6121812, 73.7843476], [18.6121537, 73.7843249], [18.6122036, 73.7842577], [18.6122743, 73.7843162], [18.6122244, 73.7843833], [18.6121812, 73.7843476], [18.6121537, 73.7843249], [18.6122036, 73.7842577], [18.6122743, 73.7843162], [18.6122244, 73.7843833], [18.6121812, 73.7843476], [18.6115657, 73.7876122], [18.6119896, 73.7881403], [18.6124305, 73.7881989], [18.6127374, 73.7882037], [18.6129272, 73.7882248], [18.613164, 73.78826], [18.6128523, 73.7904213], [18.6130967, 73.7904491], [18.6133061, 73.790473], [18.6135371, 73.7904882], [18.6135193, 73.7907397], [18.6134958, 73.7909858], [18.6134684, 73.7912574], [18.6134551, 73.7913935], [18.6134157, 73.7917831], [18.6133846, 73.7920627], [18.6132779, 73.792863], [18.6135212, 73.7928798], [18.6132779, 73.792863], [18.6133846, 73.7920627], [18.6134157, 73.7917831], [18.6134551, 73.7913935], [18.6134684, 73.7912574], [18.6134958, 73.7909858], [18.6135193, 73.7907397], [18.6135371, 73.7904882], [18.6135619, 73.7902549], [18.6135932, 73.7900643], [18.6137113, 73.7894662], [18.613736, 73.7893578], [18.6139018, 73.7883545], [18.6148893, 73.7883581], [18.6150887, 73.7883575], [18.6152135, 73.7883263], [18.6160289, 73.7873665], [18.6159129, 73.7867485], [18.6157096, 73.7858491], [18.6156703, 73.7857079], [18.6156192, 73.7855242], [18.6156976, 73.7851997], [18.6159061, 73.7851578], [18.6160412, 73.7851142], [18.6181919, 73.7843507], [18.6182485, 73.7842449], [18.6205933, 73.7823361], [18.6207876, 73.7823557], [18.6207845, 73.7833733], [18.6209018, 73.7834002], [18.6214867, 73.7835482], [18.621687, 73.7835989], [18.6215501, 73.784229], [18.621534, 73.7843404], [18.6212745, 73.7858246], [18.621534, 73.7843404], [18.6215501, 73.784229], [18.621687, 73.7835989], [18.6214867, 73.7835482], [18.6209018, 73.7834002], [18.6207845, 73.7833733], [18.6207876, 73.7823557], [18.6205933, 73.7823361], [18.6182485, 73.7842449], [18.6181919, 73.7843507], [18.6160412, 73.7851142], [18.6162467, 73.782105], [18.6159144, 73.7814807], [18.6152077, 73.7812078], [18.6152358, 73.7810276], [18.6150605, 73.7809667], [18.6149716, 73.7807789]],
+                {"bubblingMouseEvents": true, "color": "#4363d8", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#4363d8", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            poly_line_79443ff345d1dfac3e9101c864b95a0d.bindTooltip(
+                `<div>
+                     Drone D3 patrol loop — 5.93 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8df65c0587ccd4344e3d2c4382faf2b8 = L.circleMarker(
+                [18.6149716, 73.7807789],
+                {"bubblingMouseEvents": true, "color": "#4363d8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4363d8", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            circle_marker_8df65c0587ccd4344e3d2c4382faf2b8.bindTooltip(
+                `<div>
+                     D3 home/hover
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_adbb07c8ed17c54da7f08e42fce897e8 = L.polyline(
+                [[18.6367804, 73.7969738], [18.6360943, 73.7975544], [18.6359113, 73.7977093], [18.6354543, 73.7981602], [18.6346622, 73.7988313], [18.6318315, 73.801153], [18.6317075, 73.8012663], [18.6300764, 73.8026426], [18.6299148, 73.8023773], [18.6318136, 73.8007863], [18.6339596, 73.7989333], [18.6348871, 73.7981593], [18.6352202, 73.7978573], [18.635701, 73.7974402], [18.6376186, 73.7958289], [18.6368947, 73.7954116], [18.6355335, 73.7954802], [18.6350289, 73.7954106], [18.6348044, 73.7954644], [18.6350289, 73.7954106], [18.6355335, 73.7954802], [18.6368947, 73.7954116], [18.6376186, 73.7958289], [18.6383366, 73.7952221], [18.6385177, 73.795069], [18.6385289, 73.7950499], [18.6385922, 73.7949962], [18.638608, 73.7949901], [18.6387885, 73.7952201], [18.6387508, 73.7952691], [18.6386982, 73.795299], [18.6367804, 73.7969738], [18.6360943, 73.7975544], [18.6359113, 73.7977093], [18.6354543, 73.7981602], [18.6346622, 73.7988313], [18.6318315, 73.801153], [18.6317075, 73.8012663], [18.6300764, 73.8026426], [18.6299148, 73.8023773], [18.6318136, 73.8007863], [18.6339596, 73.7989333], [18.63377, 73.7982537], [18.6335602, 73.7981406], [18.632389, 73.7975091], [18.6325168, 73.7971841], [18.6337705, 73.7978886], [18.6343622, 73.798205], [18.63377, 73.7982537], [18.6335602, 73.7981406], [18.632389, 73.7975091], [18.6325168, 73.7971841], [18.6337705, 73.7978886], [18.6343622, 73.798205], [18.6348871, 73.7981593], [18.6352202, 73.7978573], [18.635701, 73.7974402], [18.6376186, 73.7958289], [18.6383366, 73.7952221], [18.6385177, 73.795069], [18.6385289, 73.7950499], [18.6385922, 73.7949962], [18.638608, 73.7949901], [18.6387885, 73.7952201], [18.6387508, 73.7952691], [18.6386982, 73.795299], [18.6367804, 73.7969738], [18.6360943, 73.7975544], [18.6359113, 73.7977093], [18.6354543, 73.7981602], [18.6346622, 73.7988313], [18.6318315, 73.801153], [18.6317075, 73.8012663], [18.6300764, 73.8026426], [18.6299148, 73.8023773], [18.6318136, 73.8007863], [18.6339596, 73.7989333], [18.6348871, 73.7981593], [18.6352202, 73.7978573], [18.635701, 73.7974402], [18.6376186, 73.7958289], [18.6383366, 73.7952221], [18.6385177, 73.795069], [18.6385289, 73.7950499], [18.6385922, 73.7949962], [18.638608, 73.7949901], [18.6387885, 73.7952201], [18.6387508, 73.7952691], [18.6386982, 73.795299], [18.6367804, 73.7969738], [18.6366281, 73.7985523], [18.6363316, 73.7988265], [18.6362125, 73.7995959], [18.6364718, 73.8001965], [18.6395013, 73.8008293], [18.6397069, 73.8008379], [18.639706, 73.8009476], [18.6394999, 73.8009345], [18.639706, 73.8009476], [18.6397043, 73.8010487], [18.6394963, 73.801045], [18.6394999, 73.8009345], [18.639706, 73.8009476], [18.6409904, 73.8023214], [18.6410755, 73.8022544], [18.6419721, 73.8015601], [18.6413424, 73.8006938], [18.6412261, 73.8003387], [18.6410207, 73.7997119], [18.6413967, 73.7988166], [18.6417381, 73.7984749], [18.6427855, 73.7980291], [18.6422518, 73.7970893], [18.6408707, 73.7947905], [18.6387508, 73.7952691], [18.6386982, 73.795299], [18.6385177, 73.795069], [18.6385289, 73.7950499], [18.6385922, 73.7949962], [18.638608, 73.7949901], [18.6392537, 73.7944372], [18.6401866, 73.7936309], [18.6402295, 73.7935815], [18.640287, 73.7935531], [18.6416899, 73.7923581], [18.642286, 73.7918335], [18.6422825, 73.7917943], [18.6426347, 73.7905067], [18.6428151, 73.790029], [18.6451503, 73.7844855], [18.6453757, 73.7830607], [18.6451503, 73.7844855], [18.6428151, 73.790029], [18.6426347, 73.7905067], [18.6422825, 73.7917943], [18.6413554, 73.7914125], [18.6411981, 73.7915384], [18.6402295, 73.7935815], [18.640287, 73.7935531], [18.6404787, 73.7937785], [18.6403946, 73.7938754], [18.6403645, 73.7938866], [18.6387885, 73.7952201], [18.6387508, 73.7952691], [18.6386982, 73.795299], [18.6367804, 73.7969738]],
+                {"bubblingMouseEvents": true, "color": "#f58231", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f58231", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            poly_line_adbb07c8ed17c54da7f08e42fce897e8.bindTooltip(
+                `<div>
+                     Drone D4 patrol loop — 15.10 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fae311adfd9f390bf35f35747dace2bf = L.circleMarker(
+                [18.6367804, 73.7969738],
+                {"bubblingMouseEvents": true, "color": "#f58231", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f58231", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            circle_marker_fae311adfd9f390bf35f35747dace2bf.bindTooltip(
+                `<div>
+                     D4 home/hover
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_cd2ace1159b745eb36fd78bf6e081b36 = L.polyline(
+                [[18.6241814, 73.7791307], [18.6246099, 73.7794441], [18.6247105, 73.7789911], [18.6246099, 73.7794441], [18.6251529, 73.7795839], [18.6259324, 73.7798886], [18.6259649, 73.7790006], [18.6273115, 73.7792024], [18.6272885, 73.7797533], [18.6278124, 73.7797627], [18.6285479, 73.7801562], [18.6287791, 73.7797169], [18.6291249, 73.7798884], [18.6289936, 73.7802375], [18.6291249, 73.7798884], [18.6292112, 73.7797104], [18.6292403, 73.7796504], [18.6294775, 73.7791613], [18.6298268, 73.7793375], [18.6300652, 73.7794579], [18.6302737, 73.7795631], [18.6303698, 73.7793602], [18.6305153, 73.7790638], [18.630638, 73.7791328], [18.6303986, 73.7796418], [18.6301432, 73.7801868], [18.6298374, 73.7808867], [18.6297101, 73.7812777], [18.6297356, 73.7813463], [18.629696, 73.7816153], [18.6295779, 73.7816854], [18.6295263, 73.7816486], [18.6293483, 73.7816557], [18.6276109, 73.7815597], [18.6271176, 73.7816438], [18.627196, 73.7820227], [18.627305, 73.7821409], [18.6274878, 73.7825286], [18.6276205, 73.7828628], [18.6281257, 73.7840298], [18.628436, 73.7847695], [18.6285919, 73.7851911], [18.6290565, 73.7861144], [18.6290283, 73.7861741], [18.6283638, 73.7863109], [18.6284787, 73.7859815], [18.6283638, 73.7863109], [18.6290283, 73.7861741], [18.6290565, 73.7861144], [18.6290283, 73.7861741], [18.6285276, 73.7852239], [18.6283777, 73.7847943], [18.628061, 73.7840662], [18.6279017, 73.7836666], [18.6277608, 73.7833354], [18.6275713, 73.7828901], [18.6274185, 73.782531], [18.627237, 73.7821558], [18.627196, 73.7820227], [18.6271176, 73.7816438], [18.6272355, 73.7807252], [18.6264706, 73.780511], [18.6260207, 73.7803813], [18.6261616, 73.7799258], [18.6259324, 73.7798886], [18.6251529, 73.7795839], [18.6246099, 73.7794441], [18.6241814, 73.7791307]],
+                {"bubblingMouseEvents": true, "color": "#911eb4", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#911eb4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            poly_line_cd2ace1159b745eb36fd78bf6e081b36.bindTooltip(
+                `<div>
+                     Drone D5 patrol loop — 3.59 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_88d05c500a0d7004bba5c4d331f9dee3 = L.circleMarker(
+                [18.6241814, 73.7791307],
+                {"bubblingMouseEvents": true, "color": "#911eb4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#911eb4", "fillOpacity": 1.0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            circle_marker_88d05c500a0d7004bba5c4d331f9dee3.bindTooltip(
+                `<div>
+                     D5 home/hover
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a4d275f9e618ed6bddab9cf16fdbce93 = L.marker(
+                [18.6202568, 73.78346669999999],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_e24f8740cb741e58d5c38fdbb00888a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "exclamation-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_a4d275f9e618ed6bddab9cf16fdbce93.bindTooltip(
+                `<div>
+                     INCIDENT
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a4d275f9e618ed6bddab9cf16fdbce93.setIcon(icon_e24f8740cb741e58d5c38fdbb00888a5);
+            
+    
+            var poly_line_c5297d27e3265ac32837f15f9e981ccb = L.polyline(
+                [[18.6207845, 73.7833733], [18.6202568, 73.78346669999999]],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": "8", "dashOffset": null, "fill": false, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            poly_line_c5297d27e3265ac32837f15f9e981ccb.bindTooltip(
+                `<div>
+                     Drone D3 air response — 59 m / 4s
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_d967dcd0fc3f33edcf81c2ba243bab21 = L.polyline(
+                [[18.6263329, 73.7961938], [18.6266245, 73.7963535], [18.6276146, 73.7969361], [18.6287189, 73.7957185], [18.6292927, 73.7950812], [18.6295716, 73.7940493], [18.6296813, 73.7937171], [18.6299726, 73.7929165], [18.6301573, 73.792444], [18.6302993, 73.792081], [18.6303309, 73.7920001], [18.6305831, 73.7913794], [18.6306789, 73.7904225], [18.6306543, 73.7901709], [18.6302614, 73.788674], [18.630141, 73.7883904], [18.6298861, 73.7877265], [18.6294578, 73.7868923], [18.6293005, 73.7866285], [18.6290283, 73.7861741], [18.6285276, 73.7852239], [18.6283777, 73.7847943], [18.628061, 73.7840662], [18.6279017, 73.7836666], [18.6277608, 73.7833354], [18.6275713, 73.7828901], [18.6274185, 73.782531], [18.6272377, 73.7825448], [18.6269675, 73.7825534], [18.6267487, 73.7825369], [18.626343, 73.7825064], [18.6262998, 73.7825031], [18.6258158, 73.7824693], [18.6256895, 73.7824778], [18.6254303, 73.7824872], [18.6251794, 73.7825128], [18.6249446, 73.7825398], [18.6247041, 73.7825644], [18.6245614, 73.7825698], [18.6244929, 73.7825617], [18.6242655, 73.7825388], [18.6239491, 73.7825258], [18.623758, 73.7825176], [18.6235801, 73.782541], [18.623333, 73.7825749], [18.6232825, 73.7825818], [18.6231412, 73.7826101], [18.6226207, 73.7827145], [18.621932, 73.7826258], [18.621687, 73.7835989], [18.6214867, 73.7835482], [18.6209018, 73.7834002], [18.6207845, 73.7833733]],
+                {"bubblingMouseEvents": true, "color": "#222", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#222", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            poly_line_d967dcd0fc3f33edcf81c2ba243bab21.bindTooltip(
+                `<div>
+                     Patrol car road route — 2685 m / 323s
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_c0a6ab0e3cf6d922817f248b561f1392 = L.marker(
+                [18.62640696252228, 73.79583511225489],
+                {
+}
+            ).addTo(map_85da0f29b5382eafbb8842aa44d54a1d);
+        
+    
+            var icon_192271c1cf2614ed9c860a98593fdd25 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_c0a6ab0e3cf6d922817f248b561f1392.bindTooltip(
+                `<div>
+                     Patrol car base / control
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c0a6ab0e3cf6d922817f248b561f1392.setIcon(icon_192271c1cf2614ed9c860a98593fdd25);
+            
+</script>
+</html>

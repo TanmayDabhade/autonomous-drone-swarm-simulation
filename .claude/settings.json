@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 list *)",
+      "Bash(pip3 install *)",
+      "Bash(python3 real_map_patrolling_routes.py)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
